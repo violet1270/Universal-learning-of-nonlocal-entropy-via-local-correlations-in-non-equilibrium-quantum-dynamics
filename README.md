@@ -1,7 +1,5 @@
 ## Universal Learning of Nonlocal Entropy via Local Correlations in Non-equilibrium Quantum Dynamics
 
----
-
 ## Overview
 
 This repository provides the code and trained neural network models
@@ -13,7 +11,6 @@ disordered XXZ spin chain.
 All models are pre-trained. Re-training from scratch is **not required**
 to reproduce the results.
 
----
 
 ### Environment
 
