@@ -1,7 +1,6 @@
 ## Universal Learning of Nonlocal Entropy via Local Correlations in Non-equilibrium Quantum Dynamics
 
 ## Overview
-
 This repository provides the code and trained neural network models
 required to reproduce the evaluation results reported in the manuscript.
 
@@ -10,7 +9,6 @@ The neural networks are used to predict nonlocal quantum mutual information
 disordered XXZ spin chain.  
 All models are pre-trained. Re-training from scratch is **not required**
 to reproduce the results.
-
 
 ### Environment
 
