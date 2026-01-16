@@ -1,6 +1,6 @@
 ## Universal Learning of Nonlocal Entropy via Local Correlations in Non-equilibrium Quantum Dynamics
 
-## Overview
+### Overview
 This repository provides the code and trained neural network models
 required to reproduce the evaluation results reported in the manuscript.
 
