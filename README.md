@@ -38,7 +38,7 @@ pip install -r requirements.txt
 ### How to Reproduce Evaluation Results
 
 Each trained model is evaluated on a corresponding test dataset.
-The pre-trained models are stored in the `Model/` directory, and the evaluation datasets are in the `data/` directory.
+The pre-trained models are stored in the `Model/` directory, and the evaluation datasets are in the `test_data/` directory.
 
 To reproduce the reported results for a specific model, run:
 
@@ -47,7 +47,7 @@ python run.py --model_dir Model/J_1_n_2_N_10_W_1_t_200 --test_data test_data/Nee
 ```
 - You can switch to other models by changing the `--model_dir` argument to point to another folder in `Model/`.
 
-- Similarly, you can evaluate on a different dataset by changing the `--test_data` argument to any CSV file in `data/`.
+- Similarly, you can evaluate on a different dataset by changing the `--test_data` argument to any CSV file in `test_data/`.
 
 The script will automatically load the corresponding `model.pkl` and `scaler.save` files in the selected model directory.
 
