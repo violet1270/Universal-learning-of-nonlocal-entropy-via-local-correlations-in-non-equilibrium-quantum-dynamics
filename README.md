@@ -75,8 +75,3 @@ All code and trained models required to reproduce the results are included
 in this repository.
 Evaluation datasets are provided in CSV format and are directly readable
 by the supplied scripts.
-
-### Contact
-
-For questions regarding the code or data, please contact the corresponding
-author of the manuscript.
